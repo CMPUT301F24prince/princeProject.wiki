@@ -5,3 +5,9 @@
 # User Storyboard
 ![User Storyboard](https://github.com/user-attachments/assets/abdbcf5b-c135-402d-855f-d0b31cccabd4)
 [User Storyboard.pdf](https://github.com/user-attachments/files/17381019/User.Storyboard.pdf)
+
+# Organizer Storyboard
+
+![Organizer Storyboard](https://github.com/user-attachments/assets/8bf15a97-2afa-43a2-8ee6-683fbf8cf8df)
+
+[Organizer Storyboard.pdf](https://github.com/user-attachments/files/17383006/Organizer.Storyboard.pdf)
