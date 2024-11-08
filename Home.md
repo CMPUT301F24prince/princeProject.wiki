@@ -7,7 +7,8 @@
 [User Storyboard.pdf](https://github.com/user-attachments/files/17381019/User.Storyboard.pdf)
 
 # Organizer Storyboard
-![Organizer Storyboard] (https://github.com/CMPUT301F24prince/princeProject/raw/main/Modified%20Organizer%20Storyboard.png)
+![Organizer Storyboard] (https://github.com/CMPUT301F24prince/princeProject/raw/main/Modified%20Organizer%20Storyboard.png
+)
 
 [Organizer Storyboard.pdf](https://github.com/CMPUT301F24prince/princeProject/raw/7276a6b4cd69369affcb516ba92d5e73411f69e8/Modified%20Organizer%20Storyboard.pdf
 )
