@@ -8,4 +8,4 @@
 
 # Organizer Storyboard
 
-[Organizer Storyboard.pdf](Modified Organizer Storyboard.pdf)
+[Organizer Storyboard.pdf](https://github.com/CMPUT301F24prince/princeProject/blob/7276a6b4cd69369affcb516ba92d5e73411f69e8/Modified%20Organizer%20Storyboard.pdf)
