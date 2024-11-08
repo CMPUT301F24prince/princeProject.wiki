@@ -10,4 +10,4 @@
 
 ![Organizer Storyboard](https://github.com/user-attachments/assets/8bf15a97-2afa-43a2-8ee6-683fbf8cf8df)
 
-[Organizer Storyboard.pdf](https://github.com/CMPUT301F24prince/princeProject/commit/706948f6472d07905309417cd71ba006e29a0639#diff-a4aa880fef189284b56c917026607f9f1fa6be5ab0878b65816c1feafc99edae)
+[Organizer Storyboard.pdf](Modified Organizer Storyboard.pdf)
