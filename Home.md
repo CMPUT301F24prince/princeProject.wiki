@@ -3,8 +3,8 @@
 [Admin Storyboard.pdf](https://github.com/user-attachments/files/17679684/Cmput.301.Admin.Storyboard.pdf)
 
 # User Storyboard
-![User Storyboard](https://github.com/user-attachments/assets/abdbcf5b-c135-402d-855f-d0b31cccabd4)
-[User Storyboard.pdf](https://github.com/user-attachments/files/17381019/User.Storyboard.pdf)
+![User Storyboard - P3](https://github.com/user-attachments/assets/b9b0d08b-f65a-4cc5-9b8e-a53681eb199b)
+[User Storyboard - P3.pdf](https://github.com/user-attachments/files/17683383/User.Storyboard.-.P3.pdf)
 
 # Organizer Storyboard
 ![Organizer Storyboard](https://github.com/CMPUT301F24prince/princeProject/raw/main/Modified%20Organizer%20Storyboard.png)
