@@ -1,6 +1,6 @@
 # Admin Storyboard
-![Untitled drawing (3)](https://github.com/user-attachments/assets/264a5437-d11e-40a3-a3c0-7b28cf2b4585)
-[Admin Storyboard.pdf](https://github.com/user-attachments/files/17372367/Admin.Storyboard.pdf)
+![updated storyboard pic](https://github.com/user-attachments/assets/ab060985-5e07-4ec9-a316-fec775301fa7)
+[Admin Storyboard.pdf](https://github.com/user-attachments/files/17679684/Cmput.301.Admin.Storyboard.pdf)
 
 # User Storyboard
 ![User Storyboard](https://github.com/user-attachments/assets/abdbcf5b-c135-402d-855f-d0b31cccabd4)
